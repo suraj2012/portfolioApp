@@ -1,0 +1,18 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    var skills = ViewData["skills"] as List<string>;
+   
+}
+
+<div class="content-area">
+    <h1>@ViewData["PageTitle"]</h1>
+
+    <ul>
+        @foreach(var skill in skills)
+        {
+            <li>@skill</li>
+        }
+    </ul>
+</div>
